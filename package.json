@@ -1,5 +1,5 @@
 {
-  "name": "babashka-mcp-server",
+  "name": "@iflow-mcp/babashka-mcp-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for interacting with Babashka",
   "type": "module",
